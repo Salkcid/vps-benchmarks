@@ -1,0 +1,12 @@
+started = 2026-12-14T09:18:39Z
+suite_version = 1
+os = "Debian GNU/Linux 13 (trixie)"
+kernel = "6.12.100+deb13-cloud-amd64"
+cpu_model = "Intel Core Processor (Haswell, no TSX)"
+load_before = "0.04 0.03 0.00"
+notes = ""
+
+[tools]
+"7zip" = "25.01"
+fio = "3.39"
+sysbench = "1.0.20"

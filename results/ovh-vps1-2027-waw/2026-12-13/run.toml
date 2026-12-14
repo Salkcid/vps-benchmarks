@@ -1,0 +1,10 @@
+started = 2026-12-13
+suite_version = 0
+os = "Debian 13"
+kernel = "6.12.100+deb13-cloud-amd64"
+cpu_model = "Intel Core Processor (Haswell, no TSX)"
+notes = "manual run; start time not recorded; fio output trimmed to the results"
+
+[tools]
+"7zip" = "25.01"
+fio = "3.39"

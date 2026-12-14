@@ -1,0 +1,14 @@
+fsync: (g=0): rw=write, bs=(R) 2300B-2300B, (W) 2300B-2300B, (T) 2300B-2300B, ioengine=sync, iodepth=1
+fio-3.39
+  write: IOPS=2507, BW=5632KiB/s (5767kB/s)(22.0MiB/4000msec); 0 zone resets
+    clat (usec): min=3, max=1281, avg= 7.80, stdev=23.17
+  fsync/fdatasync/sync_file_range:
+    sync (usec): min=131, max=9232, avg=388.77, stdev=231.60
+    sync percentiles (usec):
+     |  1.00th=[  139],  5.00th=[  143], 10.00th=[  143], 20.00th=[  147],
+     | 30.00th=[  157], 40.00th=[  184], 50.00th=[  506], 60.00th=[  529],
+     | 70.00th=[  553], 80.00th=[  578], 90.00th=[  611], 95.00th=[  644],
+     | 99.00th=[  742], 99.50th=[  791], 99.90th=[ 1237], 99.95th=[ 1516],
+     | 99.99th=[ 2769]
+Disk stats (read/write):
+  sda: ios=0/25002, sectors=0/253392, merge=0/10952, ticks=0/3379, in_queue=4781, util=83.10%

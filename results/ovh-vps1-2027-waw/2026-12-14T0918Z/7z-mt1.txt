@@ -1,0 +1,27 @@
+
+7-Zip 25.01 (x64) : Copyright (c) 1999-2025 Igor Pavlov : 2025-08-03
+ 64-bit locale=C.UTF-8 Threads:2 OPEN_MAX:1024, ASM
+
+ mt1
+Compiler:  ver:14.2.0 GCC 14.2.0 : SSE2
+Linux : 6.12.100+deb13-cloud-amd64 : #1 SMP PREEMPT_DYNAMIC Debian 6.12.100-1 (2026-07-30) : x86_64 : KVMKVMKVM : {
+PageSize:4KB THP:always hwcap:2 hwcap2:2
+Intel Core Processor (Haswell, no TSX)
+(306C1)
+
+1T CPU Freq (MHz):  2855  2847  2801  2829  2795  2781  2811
+
+RAM size:    3826 MB,  # CPU hardware threads:   2
+RAM usage:    437 MB,  # Benchmark threads:      1
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:       3917   100   3818   3811  |      59254   100   5059   5059
+23:       3437   100   3505   3502  |      58493   100   5059   5063
+24:       3268   100   3516   3514  |      56341   100   4964   4946
+25:       3231   100   3690   3689  |      55712   100   4970   4959
+----------------------------------  | ------------------------------
+Avr:      3463   100   3632   3629  |      57450   100   5013   5007
+Tot:             100   4322   4318

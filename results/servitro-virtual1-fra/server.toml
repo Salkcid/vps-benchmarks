@@ -1,0 +1,16 @@
+provider = "Servitro"
+plan = "Virtual-1"
+region = "Frankfurt, DE"
+
+vcpus = 1
+ram_gib = 4
+disk_gib = 25
+traffic = "1000 GB"
+notes = "Product line: Virtual servers - AMD EPYC 7763"
+
+[[price]]
+amount = 20.00
+currency = "USD"
+period = "year"
+seen = "2026-12-14"
+notes = "recurring amount on an order from 2025-04-25"

@@ -1,0 +1,3 @@
+- 1 vCPU, so `7z b` and `7z b -mmt1` measure the same thing; the two runs differ by <1%.
+- CPU usage stayed at 98–100% in all 7z passes: no significant steal during this run.
+- The 22 MiB fdatasync test took 114 s (87 IOPS); p99 73 ms is far above etcd's 10 ms guideline.

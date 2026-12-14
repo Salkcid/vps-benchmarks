@@ -1,0 +1,17 @@
+provider = "OVHcloud"
+plan = "VPS-1 2027"
+region = "Warsaw, PL"
+
+vcpus = 2
+ram_gib = 4
+disk_gib = 40
+disk_type = "NVMe"
+bandwidth = "500 Mbit/s"
+traffic = "unlimited"
+
+[[price]]
+amount = 54.48
+currency = "USD"
+period = "year"
+seen = "2026-12-14"
+notes = "excl. taxes, 12-month commitment; list price 70.20"

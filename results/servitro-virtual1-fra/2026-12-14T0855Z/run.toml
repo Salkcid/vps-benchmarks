@@ -1,0 +1,12 @@
+started = 2026-12-14T08:55:39Z
+suite_version = 1
+os = "Debian GNU/Linux 13 (trixie)"
+kernel = "6.12.118+deb13-amd64"
+cpu_model = "AMD EPYC 7763 64-Core Processor"
+load_before = "0.08 0.06 0.02"
+notes = "net-download.txt rerun at 09:03 UTC after fixing the test (Cloudflare refused 100 MB)"
+
+[tools]
+"7zip" = "25.01"
+fio = "3.39"
+sysbench = "1.0.20"

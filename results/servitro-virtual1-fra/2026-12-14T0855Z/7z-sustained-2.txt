@@ -1,0 +1,26 @@
+
+7-Zip 25.01 (x64) : Copyright (c) 1999-2025 Igor Pavlov : 2025-08-03
+ 64-bit locale=en_US.UTF-8 Threads:128 OPEN_MAX:1024, ASM
+
+Compiler:  ver:14.2.0 GCC 14.2.0 : SSE2
+Linux : 6.12.118+deb13-amd64 : #1 SMP PREEMPT_DYNAMIC Debian 6.12.118-1 (2026-11-20) : x86_64 : KVMKVMKVM : [FB]z
+PageSize:4KB THP:always hwcap:2 hwcap2:2
+AMD EPYC 7763 64-Core Processor
+(A00F11)
+
+1T CPU Freq (MHz):  2976  2980  2963  3009  2981  2996  3000
+
+RAM size:    3883 MB,  # CPU hardware threads:   1 / 128 : 00000000000000000000000000000001
+RAM usage:    437 MB,  # Benchmark threads:      1
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:       3666   100   3571   3567  |      67733    99   5819   5783
+23:       3218   100   3273   3279  |      63210   100   5497   5471
+24:       3181   100   3421   3421  |      57768    99   5107   5071
+25:       3025   100   3461   3454  |      58334    99   5218   5192
+----------------------------------  | ------------------------------
+Avr:      3272   100   3431   3430  |      61761    99   5410   5380
+Tot:             100   4421   4405

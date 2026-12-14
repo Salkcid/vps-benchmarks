@@ -1,0 +1,18 @@
+provider = "AWS Lightsail"
+plan = "Micro-1GB Linux with public IPv4"
+region = "Frankfurt, DE (zone A)"
+url = "https://aws.amazon.com/lightsail/pricing/"
+
+vcpus = 2
+ram_gib = 1
+disk_gib = 40
+disk_type = "SSD"
+traffic = "2 TB"
+notes = "Burstable: CPU above the plan's baseline spends credits"
+
+[[price]]
+amount = 7.00
+currency = "USD"
+period = "month"
+seen = "2026-12-14"
+notes = "list price; this instance is paid with AWS free credits"

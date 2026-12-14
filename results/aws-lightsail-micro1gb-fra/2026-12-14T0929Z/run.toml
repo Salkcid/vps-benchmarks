@@ -1,0 +1,12 @@
+started = 2026-12-14T09:29:52Z
+suite_version = 1
+os = "Ubuntu 24.04.5 LTS"
+kernel = "7.0.0-1018-aws"
+cpu_model = "Intel(R) Xeon(R) Platinum 8175M CPU @ 2.50GHz"
+load_before = "0.10 0.09 0.03"
+notes = "wg-easy containers stopped during the run (1 GB RAM, no swap); Ubuntu packages: 7zip 23.01, fio 3.36"
+
+[tools]
+"7zip" = "23.01"
+fio = "3.36"
+sysbench = "1.0.20"

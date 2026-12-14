@@ -1,0 +1,26 @@
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:2 OPEN_MAX:1024
+
+Compiler: 13.2.0 GCC 13.2.0: SSE2
+Linux : 7.0.0-1018-aws : #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:17:32 UTC 2026 : x86_64 : KVMKVMKVM : [FB] : 0.0.0.0.0.0
+PageSize:4KB THP:madvise hwcap:6 hwcap2:2
+Intel(R) Xeon(R) Platinum 8175M CPU @ 2.50GHz (50654) 
+
+1T CPU Freq (MHz):  3051  3075  3074  3077  3065  3067  3070
+1T CPU Freq (MHz): 102% 3074    99% 3075  
+
+RAM size:     909 MB,  # CPU hardware threads:   2
+RAM usage:    444 MB,  # Benchmark threads:      2
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:       6482   180   3509   6306  |      53263   200   2278   4548
+23:       6351   185   3505   6471  |      51356   200   2225   4445
+24:       6252   188   3580   6723  |      51987   199   2290   4564
+25:       6055   188   3672   6914  |      51368   200   2290   4572
+----------------------------------  | ------------------------------
+Avr:      6285   185   3566   6604  |      51994   200   2271   4532
+Tot:             192   2919   5568
